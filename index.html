@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo by Lotuscraftt — Electronics Store</title>
+<meta name="description" content="Demo by Lotuscraftt: a premium electronics store demo. Browse phones, laptops, audio and more, compare, and enquire on WhatsApp. Powered by LOTUSCRAFTT.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Demo by Lotuscraftt — Electronics Store">
+<meta property="og:description" content="Phones, laptops, audio and more. Browse, compare and enquire on WhatsApp.">
+<meta name="theme-color" content="#fdfaf1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232b2118'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23d9a95b' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<div class="announce"><div id="announce"></div></div>
+
+<div class="demobar" role="note"><b>DEMO ONLY</b><span>This is not a real store — all products and details are for display only.</span><a href="#notice">Read note</a></div>
+
+<header class="header" id="header">
+  <div class="wrap hbar">
+    <button class="icon-btn burger" data-act="menu" aria-label="Open menu"><svg class="i" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <a href="#home" class="logo" aria-label="Demo by Lotuscraftt home">
+      <span class="mark"><i></i><i></i><i></i></span>
+      <span class="ltxt"><b>LOTUSCRAFTT</b><small>Demo Electronics Store</small></span>
+    </a>
+    <div class="search" id="searchBox">
+      <input id="q" type="search" placeholder="Search products, brands, ID…" autocomplete="off" aria-label="Search">
+      <button class="clear" data-act="clearq" aria-label="Clear search">✕</button>
+      <div class="sugg" id="sugg"></div>
+    </div>
+    <nav class="nav" aria-label="Main">
+      <a href="#shop">Shop</a><a href="#new">New</a><a href="#best">Best Sellers</a><a href="#deals">Deals</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="icons">
+      <button class="icon-btn sbtn" data-act="srch" aria-label="Search"><svg class="i" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"/></svg></button>
+      <button class="icon-btn" data-act="ov" data-ov="wishlist" aria-label="Wishlist"><svg class="i" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><em id="cWish">0</em></button>
+      <button class="icon-btn" data-act="ov" data-ov="compare" aria-label="Compare"><svg class="i" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg><em id="cCmp">0</em></button>
+      <button class="icon-btn" data-act="ov" data-ov="cart" aria-label="Cart"><svg class="i" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><em id="cCart">0</em></button>
+    </div>
+  </div>
+</header>
+<nav class="strip" id="strip" aria-label="Categories"></nav>
+
+<div class="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawer-h"><b>Menu</b><button class="icon-btn" data-act="menu" aria-label="Close menu">✕</button></div>
+  <h5>Shop</h5><a href="#home">Home</a><a href="#categories">Categories</a><a href="#new">New Arrivals</a><a href="#best">Best Sellers</a><a href="#deals">Deals &amp; Offers</a><a href="#shop">All Products</a><a href="#recent">Recently Viewed</a>
+  <h5>Your lists</h5><button data-act="ov" data-ov="wishlist">Wishlist</button><button data-act="ov" data-ov="compare">Compare</button><button data-act="ov" data-ov="cart">Cart</button>
+  <h5>Information</h5><a href="#about">About Us</a><a href="#contact">Contact Us</a><a href="#faq">FAQ</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms &amp; Conditions</a><a href="#shipping">Shipping &amp; Returns</a>
+</aside>
+
+<main id="app"><noscript><p style="padding:40px;text-align:center">Please enable JavaScript to use this store.</p></noscript></main>
+
+<footer class="footer">
+  <div class="wrap fgrid">
+    <div><a href="#home" class="logo"><span class="mark"><i></i><i></i><i></i></span><span class="ltxt"><b>LOTUSCRAFTT</b><small>Demo Electronics Store</small></span></a>
+      <p>A frontend-only demo store. Products, prices and reviews are sample data. Final availability and price are confirmed by the store owner.</p></div>
+    <div><h4>Shop</h4><a href="#categories">Categories</a><a href="#new">New Arrivals</a><a href="#best">Best Sellers</a><a href="#deals">Deals</a><a href="#shop">All Products</a></div>
+    <div><h4>Help</h4><a href="#faq">FAQ</a><a href="#shipping">Shipping &amp; Returns</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms &amp; Conditions</a><a href="#contact">Contact</a></div>
+    <div><h4>Contact</h4><p>Akshaet Shukla<br><a href="tel:9270213733">9270213733</a><br><a href="https://wa.me/919270213733" target="_blank" rel="noopener">WhatsApp enquiry</a></p></div>
+  </div>
+  <div class="wrap fbase">© 2026 Demo by Lotuscraftt · Powered by LOTUSCRAFTT · Demo only, not a real store. <a href="#notice" style="display:inline;text-decoration:underline">Read the important note</a></div>
+</footer>
+<div class="ov md" id="ov-product" role="dialog" aria-modal="true" aria-label="Product"><div class="ovp"><div class="ovh"><h3>Product</h3><button class="icon-btn ovx" data-act="close" aria-label="Close">✕</button></div><div class="ovb"></div><div class="ovf"></div></div></div>
+<div class="ov dr" id="ov-cart" role="dialog" aria-modal="true" aria-label="Cart"><div class="ovp"><div class="ovh"><h3>Cart</h3><button class="icon-btn ovx" data-act="close" aria-label="Close">✕</button></div><div class="ovb"></div><div class="ovf"></div></div></div>
+<div class="ov dr" id="ov-wishlist" role="dialog" aria-modal="true" aria-label="Wishlist"><div class="ovp"><div class="ovh"><h3>Wishlist</h3><button class="icon-btn ovx" data-act="close" aria-label="Close">✕</button></div><div class="ovb"></div><div class="ovf"></div></div></div>
+<div class="ov md" id="ov-compare" role="dialog" aria-modal="true" aria-label="Compare"><div class="ovp"><div class="ovh"><h3>Compare</h3><button class="icon-btn ovx" data-act="close" aria-label="Close">✕</button></div><div class="ovb"></div><div class="ovf"></div></div></div>
+<div class="ov md" id="ov-checkout" role="dialog" aria-modal="true" aria-label="Checkout"><div class="ovp"><div class="ovh"><h3>Checkout</h3><button class="icon-btn ovx" data-act="close" aria-label="Close">✕</button></div><div class="ovb"></div><div class="ovf"></div></div></div>
+<nav class="bnav" aria-label="Quick navigation"><a href="#home"><svg class="i" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a><a href="#shop"><svg class="i" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span>Shop</span></a><button data-act="ov" data-ov="wishlist"><svg class="i" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><span>Wishlist</span></button><button data-act="ov" data-ov="cart"><svg class="i" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Cart</span></button></nav>
+<a class="wa-float" href="https://wa.me/919270213733" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="i" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
